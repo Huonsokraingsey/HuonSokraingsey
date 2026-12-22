@@ -15,10 +15,31 @@ I'm a third-year Artificial Intelligence student at the American University of P
 - **EcoVision AI:** detecting land-use change from Sentinel-2 satellite imagery (prototype in development)
 - **Explainable geospatial AI:** land valuation in Phnom Penh
 
-### Tools and skills
-- **Data analysis:** Python, pandas, NumPy, Matplotlib, GeoPandas, Streamlit
-- **Machine learning:** PyTorch, TensorFlow, scikit-learn, XGBoost, Hugging Face
-- **Development:** Git, Docker
+### Tech stack
+**Data analysis**
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="40" alt="Python" title="Python" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" height="40" alt="pandas" title="pandas" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" height="40" alt="NumPy" title="NumPy" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" height="40" alt="Matplotlib" title="Matplotlib" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/streamlit/streamlit-original.svg" height="40" alt="Streamlit" title="Streamlit" />
+</p>
+
+**Machine learning**
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" height="40" alt="PyTorch" title="PyTorch" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tensorflow/tensorflow-original.svg" height="40" alt="TensorFlow" title="TensorFlow" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" height="40" alt="scikit-learn" title="scikit-learn" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/huggingface/huggingface-original.svg" height="40" alt="Hugging Face" title="Hugging Face" />
+</p>
+
+**Development**
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="40" alt="Git" title="Git" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" height="40" alt="Docker" title="Docker" />
+</p>
+
+Also: GeoPandas, XGBoost
 
 ### Beyond code
 Math and physics enthusiast. I grew up competing in math olympiads, earned a few medals along the way, and now enjoy coaching high school students for theirs.
