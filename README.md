@@ -11,7 +11,7 @@ I'm a third-year Artificial Intelligence student at the American University of P
 - 🏆 Began as a campus food-sharing project that won a 5,000 SGD Winning Proposal Grant at the Asian Undergraduate Symposium 2024, NUS
 
 ### Also working on
-- **Khmer NLP and LLMs:** research on a language with little labelled data
+- **Khmer NLP and LLMs:** research on a Low-resource languages (right now on khmer)
 - **EcoVision AI:** detecting land-use change from Sentinel-2 satellite imagery (prototype in development)
 - **Explainable geospatial AI:** land valuation in Phnom Penh
 
