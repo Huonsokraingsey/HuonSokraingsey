@@ -25,4 +25,4 @@ Math and physics enthusiast. I grew up competing in math olympiads, earned a few
 
 I speak Khmer, English and Chinese.
 
-📫 [LinkedIn](https://www.linkedin.com/in/sokraingsey-huon-473a7b2b9)s
+📫 [LinkedIn](https://www.linkedin.com/in/sokraingsey-huon-473a7b2b9)
